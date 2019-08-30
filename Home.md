@@ -3,6 +3,8 @@ Welcome to the education-service wiki!
 
 
 GET /module/list
+
+```JSON
 [
     {
         "id": "id",
@@ -20,8 +22,11 @@ GET /module/list
         ]
     }
 ]
+```
 
 GET /module/{idModule}/submodule/{idSubmodule}
+
+```JSON
 {
     "id": "id",
     "name": "name",
@@ -29,9 +34,12 @@ GET /module/{idModule}/submodule/{idSubmodule}
     "image": "image url",
     "quiz": "id"
 }
+```
 
 
 GET /quiz/{id}
+
+```JSON
 {
     "id": "id", 
     "questions": [
@@ -46,3 +54,4 @@ GET /quiz/{id}
         }
     ]
 }
+```
