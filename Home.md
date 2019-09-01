@@ -56,26 +56,14 @@ GET /module/{idModule}/submodule/{idSubmodule}
 }
 ```
 
-POST /module/unlock/next
+POST /{moduleId}/submodule/{submoduleId}/completed
 ```
+Complete submodule.
+Set module to complete when every submodule is completed.
 Unlock next module.
 ```
 
-GET /quiz/{id}
-
-```JSON
-{
-    "id": "id", 
-    "questions": [
-        {
-            "id": "id",
-            "description": "description",
-            "options": [
-                {
-                    "description": "description",
-                }
-            ]
-        }
-    ]
-}
+POST /module/unlock/next
+```
+Unlock next module.
 ```
