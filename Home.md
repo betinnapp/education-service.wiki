@@ -1,6 +1,11 @@
 Welcome to the education-service wiki!
 
-
+Every request body needs a token:
+```JSON
+{
+	"token": "52bcc69b-602f-467a-95de-594cdd1d88bb"
+}
+```
 
 GET /module/list
 
@@ -51,6 +56,10 @@ GET /module/{idModule}/submodule/{idSubmodule}
 }
 ```
 
+POST /module/unlock/next
+```
+Unlock next module.
+```
 
 GET /quiz/{id}
 
