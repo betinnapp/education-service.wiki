@@ -59,6 +59,7 @@ GET /module/{idModule}/submodule/{idSubmodule}
 POST /{moduleId}/submodule/{submoduleId}/completed
 ```
 Complete submodule.
+Unlock next submodule.
 Set module to complete when every submodule is completed.
 Unlock next module when user completes current module.
 ```
