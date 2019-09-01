@@ -1,6 +1,6 @@
 Welcome to the education-service wiki!
 
-Every request body needs a token:
+Every request body needs an unique user token:
 ```JSON
 {
 	"token": "52bcc69b-602f-467a-95de-594cdd1d88bb"
