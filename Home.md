@@ -41,11 +41,13 @@ GET /module/{idModule}/submodule/{idSubmodule}
 
 ```JSON
 {
-    "id": "id",
-    "name": "name",
-    "content": "content",
-    "image": "image url",
-    "quiz": "id"
+    "id": "621c5aa3-bfc6-4df8-897b-148d53701cac",
+    "name": "Submodule 1.2",
+    "content": "Submodule 1.2",
+    "image": "https://media3.s-nbcnews.com/j/newscms/2019_06/2746941/190208-stock-money-fanned-out-ew-317p_fa445b2f6f3e86a3ffa18707e6a8adcb.fit-760w.jpg",
+    "quizId": null,
+    "submoduleOrder": 2,
+    "status": "LOCKED"
 }
 ```
 
