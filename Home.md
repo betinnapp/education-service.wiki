@@ -56,7 +56,7 @@ GET /module/{idModule}/submodule/{idSubmodule}
 }
 ```
 
-POST /{moduleId}/submodule/{submoduleId}/completed
+POST module/{moduleId}/submodule/{submoduleId}/completed
 ```
 Complete submodule.
 Unlock next submodule.
