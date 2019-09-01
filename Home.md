@@ -60,7 +60,7 @@ POST /{moduleId}/submodule/{submoduleId}/completed
 ```
 Complete submodule.
 Set module to complete when every submodule is completed.
-Unlock next module.
+Unlock next module when user completes current module.
 ```
 
 POST /module/unlock/next
